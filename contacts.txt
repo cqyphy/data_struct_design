@@ -1,0 +1,12 @@
+张三|13800138000|123456789|zhangsan_wx|zhangsan@qq.com
+李四|13900139001|234567890|lisi_wx|lisi@163.com
+王五|13700137002|345678901|wangwu_wx|wangwu@126.com
+赵六|13600136003|456789012|zhaoliu_wx|zhaoliu@qq.com
+欧阳娜娜|13500135004|567890123|ouyang_wx|ouyang@example.com
+钱七|13400134005|678901234|qianqi_wx|qianqi@163.com
+孙八|13300133006|789012345|sunba_wx|sunba@126.com
+周杰|13200132007|890123456|zhoujie_wx|zhoujie@qq.com
+吴九|13100131008|901234567|wujiu_wx|wujiu@163.com
+郑十|13000130010|012345678|zhengshi_wx|zhengshi@126.com
+张三|13999999999|111111|zs2|zs2@qq.com
+只有姓名没有电话的行
