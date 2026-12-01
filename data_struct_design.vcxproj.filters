@@ -18,6 +18,9 @@
     <ClCompile Include="main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="contact_list.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="contractor.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
@@ -26,10 +29,10 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="contractor.h">
+    <ClInclude Include="contact_list.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="input.h">
+    <ClInclude Include="contractor.h">
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="manager.h">
