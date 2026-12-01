@@ -115,13 +115,32 @@ void manager::build_by_files(std::string filename) {//文件里必须以'|'为�
 	}
 
 	bool manager::drop() {
-
+		std::cout << "input the name of the contractor that you want to delete:" << std::endl;
+		std::string name;
+		std::cin >> name;
+		int index = seek(name);
+		std::cout << "infomation:" << std::endl 
+			<< contractors[index] << std::endl
+			<< "delete this contrator?(y/n)" << std::endl;
+		char tmp;
+		std::cin >> tmp;
+		if (tmp == 'Y' || tmp == 'y')
+		{
+			auto it = contractors.begin() + index;
+			contractors.erase(it);
+			return 1;
+		}
+		else return 0;
 	}
 
 	void manager::output_all() {
-
+		std::cout << "all contractors:" << std::endl
+			<< "name\tphone number\tqq number\twechat number\temail" << std::endl;
+		for (auto& x : contractors) {
+			std::cout << x << std::endl;
+		}
 	}
 
-	void manager::output_one() {
-
+	void manager::output_one(int where) {
+		std::cout << contractors[where] << std::endl;
 	}

@@ -1,5 +1,6 @@
 ﻿#pragma once
 #include <string>
+#include <iostream>
 class contractor
 {
 private:
@@ -11,6 +12,7 @@ private:
 public:
 	contractor() = default;
 	contractor(std::string name, std::string phone, std::string qq, std::string wechat, std::string email) :name(name), phone_num(phone), qq_num(qq), wechat_num(wechat), email(email) {};
+	friend std::ostream& operator<< (std::ostream& out, contractor& p);
 	//getters
 	std::string getname() { return name; }
 	std::string getphone() { return phone_num; }
