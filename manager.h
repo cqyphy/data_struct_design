@@ -1,30 +1,20 @@
 ﻿#pragma once
 #include "contractor.h"
-#include <vector>
+#include "contact_list.h"
 class manager
 {
 private:
-	std::vector<contractor> contractors;
+	contact_list contacts;		// 自己写的链表类，代替原来的 std::vector<contractor>
 public:
 	manager() = default;
 	//功能模块
 	void build_by_files(std::string filename);
 	bool insert();
-	int seek(std::string name);
+	contractor* seek(std::string name);		// 链表没有下标，所以返回结点里的数据指针
 	void alter_info(std::string name);
 	bool drop();
 	void output_all();
-	void output_one(int where);
+	void output_one(contractor* p);
 };
 
-void main_menu() {
-	std::cout << "contractor manager" << std::endl
-		<< "1.build address book from file" << std::endl
-		<< "2.insert a contractor" << std::endl
-		<< "3.seek contractor by name" << std::endl
-		<< "4.alter contractor's infomation" << std::endl
-		<< "5.delete contractor" << std::endl
-		<< "6.output all contractors' infomation" << std::endl
-		<< "7.output one contractor's infomation" << std::endl
-		<< "8.exit" << std::endl;
-}
+void main_menu();	// 函数体放到 manager.cpp 里，头文件只留声明，否则两个 .cpp 都包含会重复定义
